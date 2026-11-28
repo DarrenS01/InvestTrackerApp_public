@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.0.19.15",
+   "version": "1.0.19.16",
    "date": "2026-11-28",
-   "changes": "Demo data test leaves the other tests' database alone",
+   "changes": "Phone can make changes (Settings > Phone > Changes from the phone, on by default); imports, backups, profiles, the PIN, updates and phone access stay computer-only",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "8b74835adb14f346bf9763bfe8d987f49e85e444dd73df0bce255d2bdb9a0bcd",
-    "size": 19786209
+    "sha256": "dbeda358d27b664d185df967dcd164461183c300d66ff3f152bb140af5d62abd",
+    "size": 19786649
    }
   }
  ]
