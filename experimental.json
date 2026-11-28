@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.0.19.16",
+   "version": "1.0.19.17",
    "date": "2026-11-28",
-   "changes": "Phone can make changes (Settings > Phone > Changes from the phone, on by default); imports, backups, profiles, the PIN, updates and phone access stay computer-only",
+   "changes": "Phone: Update computer (with the PIN) installs the newest version on the computer, which restarts; the phone reopens when it's back",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "dbeda358d27b664d185df967dcd164461183c300d66ff3f152bb140af5d62abd",
-    "size": 19786649
+    "sha256": "6668eae01ff4a1cb4de2cf5ed232a0bf86892c35fe376e81452c7feb1e255983",
+    "size": 19788819
    }
   }
  ]
