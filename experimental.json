@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.0.19.22",
+   "version": "1.1.0.23",
    "date": "2026-11-28",
-   "changes": "Phone: tapping the version (or Menu > Update app) checks now for a newer version and offers to update the computer",
+   "changes": "1.1.0: phone access through Tailscale, phone layout, privacy mode on every page, fuller charts, Summit Experimental",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "608fbdde96be116452a34846fabbb9e9c538873051d95e874ce191b328186e5a",
-    "size": 19790437
+    "sha256": "3f84ca722a660b6fc11ee5089e25bc99eafb1ae45638afac2690feff18ca67c3",
+    "size": 19789872
    }
   }
  ]
