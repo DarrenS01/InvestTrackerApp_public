@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.0.19.4",
+   "version": "1.0.19.5",
    "date": "2026-11-28",
-   "changes": "Phone: the version is plain text and PC-only menu items are hidden; a blocked page goes back to the page you were on, not the helper script",
+   "changes": "Privacy mode on every page (Margin shows % instead of dollars); phone: tab icons on one line, help and version at the bottom, Settings as a full page with a red X, swipe between pages",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "864160e69e23a166362b9336845557ccab5059d42259764f3bad01f4326bce2b",
-    "size": 19780020
+    "sha256": "1548d9f9e69120db241936b15e12b45fac527eeac1de40d2fa601142e4798406",
+    "size": 19783875
    }
   }
  ]
