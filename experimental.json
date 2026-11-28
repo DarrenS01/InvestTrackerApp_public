@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.0.19.6",
+   "version": "1.0.19.7",
    "date": "2026-11-28",
-   "changes": "Phone: Overview edge to edge with shorter tiles and fewer chart points, top bar hides while scrolling down, Settings without what changes the computer, Accounts without the ID column and margin label, tap to read notes; phones no longer enlarge some tables' text",
+   "changes": "Margin, privacy mode: gains, interest, tax saved and net shown as percentages (of the position, the loan or the interest)",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "1bc7a0800fc183f534a31f1819abbcea834d86a401553f26a740d074f90bbaba",
-    "size": 19783349
+    "sha256": "5c4a8be49e0459a97a2babf3f9cfdfde25a6579c2868eefa155ba7cd9d6d6205",
+    "size": 19782289
    }
   }
  ]
