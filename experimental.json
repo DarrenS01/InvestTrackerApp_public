@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.0.19.9",
+   "version": "1.0.19.10",
    "date": "2026-11-28",
-   "changes": "Phone: charts use the full width with one value label at the top; the Overview chart reaches the screen edges",
+   "changes": "Phone charts: the highest value in view as the one label; chart hints removed; the mortgage calculator is never hidden by privacy mode",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "07f29d3fbeec640588e86ebab45e9367a1e349cbdb722f5717b36a25f385e524",
-    "size": 19785273
+    "sha256": "80b97b3c28ec1a00bae94fa94a9b4f61786130fcdfaa69a7512bfb3563c58437",
+    "size": 19784812
    }
   }
  ]
