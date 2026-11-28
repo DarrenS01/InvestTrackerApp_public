@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.0.19.11",
+   "version": "1.0.19.12",
    "date": "2026-11-28",
-   "changes": "Phone: Overview and Transactions charts first, on the page instead of a card; cards closer to the screen edges; account counts as a number only",
+   "changes": "Charts reach just past the data (grid lines stop at the last round value) and line charts are 10% taller; Settings > Phone: setup steps, including adding Summit to an iPhone or Android home screen",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "fb39e7ac7a81c48294235d6bdcc51b1ee0ad3c59f09154ab4c79bdb009f8794e",
-    "size": 19784861
+    "sha256": "a7db32e1daab2e00295600d1b751856aef16d18d607e9dcb31fd8136c5bc55c2",
+    "size": 19786180
    }
   }
  ]
