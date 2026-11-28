@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.0.19.14",
+   "version": "1.0.19.15",
    "date": "2026-11-28",
-   "changes": "Demo profile for testing (tools/demo_data.py): five years of made-up investments with a margin loan, a year of spending, home, car, mortgage, car loan and tax slips; every page is checked against it",
+   "changes": "Demo data test leaves the other tests' database alone",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "5d454dfd2f29870b2dcf249aad45874b45160e7ed46b44820e01e89d9eb97470",
-    "size": 19785949
+    "sha256": "8b74835adb14f346bf9763bfe8d987f49e85e444dd73df0bce255d2bdb9a0bcd",
+    "size": 19786209
    }
   }
  ]
