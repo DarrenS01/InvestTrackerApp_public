@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.0.19.19",
+   "version": "1.0.19.20",
    "date": "2026-11-28",
-   "changes": "Touch screens: the first tap on an Investments bar shows its breakdown, a second tap lists those transactions",
+   "changes": "Market & Reference Data follows the Tax year at the top (the second year box is gone); phone: sub-tabs on one sideways-scrolling line with the open one in view and the tax year kept at the right",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "29042b12a7d1448486d2dede08da13473a78534f31ba4d816508e1c3a8a9bb21",
-    "size": 19789094
+    "sha256": "cad98776fe710e44058a66118f77752a9b9275e51f0b255874c4bd6ee0752eb3",
+    "size": 19788536
    }
   }
  ]
