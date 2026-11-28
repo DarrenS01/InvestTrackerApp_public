@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.0.19.17",
+   "version": "1.0.19.18",
    "date": "2026-11-28",
-   "changes": "Phone: Update computer (with the PIN) installs the newest version on the computer, which restarts; the phone reopens when it's back",
+   "changes": "Phone browser test leaves the other tests' database alone",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "6668eae01ff4a1cb4de2cf5ed232a0bf86892c35fe376e81452c7feb1e255983",
-    "size": 19788819
+    "sha256": "373d89d95834672a16f10e14a90fbda2481c106833dc4c700f55b70e57ebaa4d",
+    "size": 19787939
    }
   }
  ]
