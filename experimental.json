@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.0.19.7",
+   "version": "1.0.19.8",
    "date": "2026-11-28",
-   "changes": "Margin, privacy mode: gains, interest, tax saved and net shown as percentages (of the position, the loan or the interest)",
+   "changes": "Margin, privacy mode: the interest calculator's loan starts at 0 and can be typed in (results in dollars); on a phone the Margin loan card is hidden",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "5c4a8be49e0459a97a2babf3f9cfdfde25a6579c2868eefa155ba7cd9d6d6205",
-    "size": 19782289
+    "sha256": "5676eb354500888f008bb8cc983295ed18a8567735d764dc5220f36d72c3c798",
+    "size": 19783141
    }
   }
  ]
