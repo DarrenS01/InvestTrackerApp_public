@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.1.0.23",
+   "version": "1.1.0.24",
    "date": "2026-11-28",
-   "changes": "1.1.0: phone access through Tailscale, phone layout, privacy mode on every page, fuller charts, Summit Experimental",
+   "changes": "Read more statement PDFs: common Canadian cards and bank accounts, group plan statements, and teach Summit any other layout",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "3f84ca722a660b6fc11ee5089e25bc99eafb1ae45638afac2690feff18ca67c3",
-    "size": 19789872
+    "sha256": "c8596ea91da88db49693fad6105ef5c7a0bad1e2542eddfac65a785d6520924e",
+    "size": 19804555
    }
   }
  ]
