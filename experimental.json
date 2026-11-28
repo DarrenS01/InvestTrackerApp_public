@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.0.19.18",
+   "version": "1.0.19.19",
    "date": "2026-11-28",
-   "changes": "Phone browser test leaves the other tests' database alone",
+   "changes": "Touch screens: the first tap on an Investments bar shows its breakdown, a second tap lists those transactions",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "373d89d95834672a16f10e14a90fbda2481c106833dc4c700f55b70e57ebaa4d",
-    "size": 19787939
+    "sha256": "29042b12a7d1448486d2dede08da13473a78534f31ba4d816508e1c3a8a9bb21",
+    "size": 19789094
    }
   }
  ]
