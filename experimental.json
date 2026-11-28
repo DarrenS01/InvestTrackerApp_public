@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.0.19.10",
+   "version": "1.0.19.11",
    "date": "2026-11-28",
-   "changes": "Phone charts: the highest value in view as the one label; chart hints removed; the mortgage calculator is never hidden by privacy mode",
+   "changes": "Phone: Overview and Transactions charts first, on the page instead of a card; cards closer to the screen edges; account counts as a number only",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "80b97b3c28ec1a00bae94fa94a9b4f61786130fcdfaa69a7512bfb3563c58437",
-    "size": 19784812
+    "sha256": "fb39e7ac7a81c48294235d6bdcc51b1ee0ad3c59f09154ab4c79bdb009f8794e",
+    "size": 19784861
    }
   }
  ]
