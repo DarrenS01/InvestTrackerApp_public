@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.0.19.5",
+   "version": "1.0.19.6",
    "date": "2026-11-28",
-   "changes": "Privacy mode on every page (Margin shows % instead of dollars); phone: tab icons on one line, help and version at the bottom, Settings as a full page with a red X, swipe between pages",
+   "changes": "Phone: Overview edge to edge with shorter tiles and fewer chart points, top bar hides while scrolling down, Settings without what changes the computer, Accounts without the ID column and margin label, tap to read notes; phones no longer enlarge some tables' text",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "1548d9f9e69120db241936b15e12b45fac527eeac1de40d2fa601142e4798406",
-    "size": 19783875
+    "sha256": "1bc7a0800fc183f534a31f1819abbcea834d86a401553f26a740d074f90bbaba",
+    "size": 19783349
    }
   }
  ]
