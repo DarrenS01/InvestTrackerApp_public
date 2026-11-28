@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.0.19.12",
+   "version": "1.0.19.13",
    "date": "2026-11-28",
-   "changes": "Charts reach just past the data (grid lines stop at the last round value) and line charts are 10% taller; Settings > Phone: setup steps, including adding Summit to an iPhone or Android home screen",
+   "changes": "Spending: Edit categories at the top right beside the tabs, no months-of-data line; touch screens: the first tap on a chart shows the values, a second tap opens that month",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "a7db32e1daab2e00295600d1b751856aef16d18d607e9dcb31fd8136c5bc55c2",
-    "size": 19786180
+    "sha256": "6dfab4914932f1fa85b2956c79fb07da560b62aace329912c1330a532adf6625",
+    "size": 19785030
    }
   }
  ]
