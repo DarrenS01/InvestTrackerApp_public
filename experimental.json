@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.1.0.27",
+   "version": "1.1.0.28",
    "date": "2026-11-29",
-   "changes": "Phone offline: PIN box at once while Summit checks the computer; no blank page when locking with the computer off",
+   "changes": "Phone: the saved copy goes back to the live page by itself when the computer answers",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "c65b3b22390e190ab11d805d6dd49795ff0662138461d2606be78a82aa3b4ece",
-    "size": 19807665
+    "sha256": "ad56ebe92ee9c613ffe67a0bbe941285931f125dd6bd83d84c495a36bfa97336",
+    "size": 19809947
    }
   }
  ]
