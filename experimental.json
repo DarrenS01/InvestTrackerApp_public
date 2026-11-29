@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.1.0.25",
+   "version": "1.1.0.26",
    "date": "2026-11-29",
-   "changes": "Phone: leaving the app for 30 seconds locks Summit; the idle timeout works with Never and after the phone sleeps",
+   "changes": "Phone: Update computer shows Updating at once and downloads in the background; a failed download shows there",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "92c431b601f66225fb965a777783dbadd779268d5849939ace84e7f7f6f90e0b",
-    "size": 19806484
+    "sha256": "b4abb3cbc112bf59bf3d83f2eb3cac7b74a347eaaf000e352246c9e223d94fa4",
+    "size": 19807559
    }
   }
  ]
