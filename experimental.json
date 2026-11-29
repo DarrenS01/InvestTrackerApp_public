@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.1.0.30",
+   "version": "1.1.0.31",
    "date": "2026-11-29",
-   "changes": "Window: set the icon after the window shows, on the window's own thread (setting it in the shown event could freeze a new window)",
+   "changes": "Spending: savings goal shows as typed (25, not 25.0)",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "ddb58c4e8b7e46d335b0330832d923465d6ba5aa5b6516a713b118dd9c9e78eb",
-    "size": 19813747
+    "sha256": "30c8a2485bbe9100c80b2a18dc74affd48f6cb035d5557d316512513b87c2e73",
+    "size": 19815249
    }
   }
  ]
