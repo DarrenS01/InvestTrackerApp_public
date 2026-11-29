@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.1.0.26",
+   "version": "1.1.0.27",
    "date": "2026-11-29",
-   "changes": "Phone: Update computer shows Updating at once and downloads in the background; a failed download shows there",
+   "changes": "Phone offline: PIN box at once while Summit checks the computer; no blank page when locking with the computer off",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "b4abb3cbc112bf59bf3d83f2eb3cac7b74a347eaaf000e352246c9e223d94fa4",
-    "size": 19807559
+    "sha256": "c65b3b22390e190ab11d805d6dd49795ff0662138461d2606be78a82aa3b4ece",
+    "size": 19807665
    }
   }
  ]
