@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.1.0.31",
+   "version": "1.1.0.32",
    "date": "2026-11-29",
-   "changes": "Spending: savings goal shows as typed (25, not 25.0)",
+   "changes": "Spending % chart: savings goal box in the legend, 0 (no marks) for a new profile",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "30c8a2485bbe9100c80b2a18dc74affd48f6cb035d5557d316512513b87c2e73",
-    "size": 19815249
+    "sha256": "7123e30acf32cc15cbb8ca5918ad9ce45a434a408ea1a343639b6b946727f90b",
+    "size": 19819184
    }
   }
  ]
