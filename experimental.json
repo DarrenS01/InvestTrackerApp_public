@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.1.0.24",
-   "date": "2026-11-28",
-   "changes": "Read more statement PDFs: common Canadian cards and bank accounts, group plan statements, and teach Summit any other layout",
+   "version": "1.1.0.25",
+   "date": "2026-11-29",
+   "changes": "Phone: leaving the app for 30 seconds locks Summit; the idle timeout works with Never and after the phone sleeps",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "c8596ea91da88db49693fad6105ef5c7a0bad1e2542eddfac65a785d6520924e",
-    "size": 19804555
+    "sha256": "92c431b601f66225fb965a777783dbadd779268d5849939ace84e7f7f6f90e0b",
+    "size": 19806484
    }
   }
  ]
