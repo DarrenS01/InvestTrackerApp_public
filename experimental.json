@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.1.0.29",
+   "version": "1.1.0.30",
    "date": "2026-11-29",
-   "changes": "Spending: savings (money moved to savings or investments, never counted twice), % of income chart with a savings goal; demo saves and earns more than it spends",
+   "changes": "Window: set the icon after the window shows, on the window's own thread (setting it in the shown event could freeze a new window)",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "0646e092c78c937957abb7954e5215dd55b03f42ba2eb6713181a7940f0deba8",
-    "size": 19812849
+    "sha256": "ddb58c4e8b7e46d335b0330832d923465d6ba5aa5b6516a713b118dd9c9e78eb",
+    "size": 19813747
    }
   }
  ]
