@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.1.0.33",
+   "version": "1.1.0.34",
    "date": "2026-11-29",
-   "changes": "Spending: narrower date column, month grid picker",
+   "changes": "Spending: % bars keep their width and scroll sideways on phones (scale fixed); offline copy keeps each timeframe; savings = money that goes in and stays (paid out of savings counts against, own moves never count); any *Income category is income; Income tile first in chart colours",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "147c14f166a4d87f51830a848da7c5fd39b4a37331cc2e00555f323d2111d64d",
-    "size": 19820591
+    "sha256": "bbc9c1f42091657d5c0e68ff80e538706c541c262e7d8fe3068415064b84b10f",
+    "size": 19820887
    }
   }
  ]
