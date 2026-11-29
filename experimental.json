@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.1.0.35",
+   "version": "1.1.0.36",
    "date": "2026-11-29",
-   "changes": "Spending chart: picking a month or day on the chart keeps the chart's timeframe; only tiles and lists change",
+   "changes": "Spending chart: the picked month or days are shaded on the chart",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "ffc0ea5def22799ca7d35a3f26687dec96377f13315234ddbe1824e213a80c40",
-    "size": 19823421
+    "sha256": "52facd1868ae70f1e684a571c183567bdd610bc02ab734f61de2363d06d6fc4d",
+    "size": 19822144
    }
   }
  ]
