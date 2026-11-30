@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.1.0.45",
+   "version": "1.1.0.46",
    "date": "2026-11-30",
-   "changes": "Overview: Assets and Liabilities cards and tables hidden when there's nothing counted in them",
+   "changes": "Accounts: one + Add button at the top; picking what it is (investment account, asset or liability) shows the right boxes and files it in the right table. Info: no planner notes",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "90c316aea9dca73bfe4ee8a9de7d793d9b9fbc23e773566157244c7495241b7d",
-    "size": 19827040
+    "sha256": "70bd512e11e3253bdf4f8ead13f104e1111ff235df08ba9d6887676e0775f62c",
+    "size": 19827014
    }
   }
  ]
