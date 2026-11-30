@@ -1,6 +1,21 @@
 {
   "versions": [
     {
+      "version": "1.1.1",
+      "date": "2026-11-30",
+      "changes": "Spending: chart 6M to 5Y and daily 30D/90D, a % of income view with a savings goal, averages, a month picker, sort and filter by group, lines you choose in Settings, and after you retire spending against your plan; Retirement: retirement date (I'm retired in your profile), steadier 90% figures for every spending policy, Age column stays put; Mortgage: buying a home (land transfer tax, first-time buyer relief, default insurance, cost to own), saved inputs, updates as you type, yearly balances; Margin: real return on your own money; accounts can be left out of net worth; phone: deleting no longer opens a blank code page, and many layout fixes.",
+      "exe": {
+        "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/v1.1.1/InvestTracker.exe",
+        "sha256": "c1f42dce9ab55c3acc646ac1fbbceb363fb69cbe89b703252f3d07cdf3b0da33",
+        "size": 20434313
+      },
+      "zip": {
+        "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/v1.1.1/invest-tracker-1.1.1.zip",
+        "sha256": "964800c5e9701c89bded984cbec8276bedf053b34854023b6158f07c5a4a2f0e",
+        "size": 1314125
+      }
+    },
+    {
       "version": "1.1.0",
       "date": "2026-11-28",
       "changes": "Phone access: see and change Summit on your phone through Tailscale, with its own PIN, an encrypted copy for when the computer is off, and Update computer from the phone; a phone layout with tab icons, swipe between pages and Settings as a page; privacy mode on every page (Margin in percentages); charts use the full height; Summit Experimental test builds run beside Summit.",
