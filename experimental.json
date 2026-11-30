@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.1.0.43",
+   "version": "1.1.0.44",
    "date": "2026-11-30",
-   "changes": "% chart labels: right above their bar; no spending shows 0% at the 0 line; no -0%",
+   "changes": "Slips: last year's slips show as Expected until March (then Missing); Not this year stops flagging one",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "c137c3199839f41ed5186d9da9843e3f52e6ae970696a591ecee6a2cc00454db",
-    "size": 19824754
+    "sha256": "fc52b6f04ccc0fd9435e0805cf499b0b51e5336961e7ac5c118c3108e7d9102a",
+    "size": 19826041
    }
   }
  ]
