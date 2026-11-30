@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.1.0.47",
+   "version": "1.1.0.48",
    "date": "2026-11-30",
-   "changes": "Retirement: fix a quote that broke the page script",
+   "changes": "Margin: whole-account real return is a % of your own money (position less the loan); each year shows its average position, loan and your part (tile and chart tooltip)",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "238677238b9cb88c4316c6de4efde84adec9080ddd4c83cbc5e14cff89e8c52c",
-    "size": 19830766
+    "sha256": "6906b4128ad505451634ef58f264b7da48c2553bf71045b34b14aa8bb6654868",
+    "size": 19842610
    }
   }
  ]
