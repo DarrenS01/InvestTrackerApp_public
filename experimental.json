@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.1.0.37",
+   "version": "1.1.0.38",
    "date": "2026-11-30",
-   "changes": "Transactions: sort by group (then category) as well as category",
+   "changes": "All charts 10% taller",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "6f234dc2f93e107ac69d6614d044b48f5583fe1d34ec9478b6b7f31c5d44d620",
-    "size": 19824427
+    "sha256": "c325f08f18aad4906bf920648b9e17fbf036a21ca2a6f4dc507ef34fb6b0a00b",
+    "size": 19822952
    }
   }
  ]
