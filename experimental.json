@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.1.0.41",
+   "version": "1.1.0.42",
    "date": "2026-11-30",
-   "changes": "Saved tile lists every row that counts toward Saved (any category), each showing what it adds",
+   "changes": "Spending chart: 6M/3Y/5Y leave out the cut-short first month (was drawn near $0)",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "02156dfd54ea21afe85ed7cd57be8ed9ec02ca09abe4c4ae17e79cd37b5fa216",
-    "size": 19824318
+    "sha256": "d302a17ce3831a0535b3265e41855702e5b35b7c81c784a77108b4d371fd31b5",
+    "size": 19823971
    }
   }
  ]
