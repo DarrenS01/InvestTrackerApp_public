@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.1.0.39",
+   "version": "1.1.0.40",
    "date": "2026-11-30",
-   "changes": "Transactions filter: each group heading is itself the 'whole group' choice; no separate Whole group list",
+   "changes": "Spending chart: months with nothing but transfers or ignored rows are left out instead of drawn as $0",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "081f5071e8f7bdf5232c5a4c74103ce856cc90726d4d80ceba298477dbdc4687",
-    "size": 19823889
+    "sha256": "1ea151e26d803598ba770736c2bc22268998d7e8b1af3523c82be25f21618fcc",
+    "size": 19824131
    }
   }
  ]
