@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.1.0.42",
+   "version": "1.1.0.43",
    "date": "2026-11-30",
-   "changes": "Spending chart: 6M/3Y/5Y leave out the cut-short first month (was drawn near $0)",
+   "changes": "% chart labels: right above their bar; no spending shows 0% at the 0 line; no -0%",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "d302a17ce3831a0535b3265e41855702e5b35b7c81c784a77108b4d371fd31b5",
-    "size": 19823971
+    "sha256": "c137c3199839f41ed5186d9da9843e3f52e6ae970696a591ecee6a2cc00454db",
+    "size": 19824754
    }
   }
  ]
