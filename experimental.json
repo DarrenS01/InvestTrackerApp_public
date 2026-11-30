@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.1.0.49",
+   "version": "1.1.0.50",
    "date": "2026-11-30",
-   "changes": "Spending chart lines (Averages, Income, Saved/Withdrawn) are set in Settings \u2192 Modules \u2192 Spending instead of buttons on the chart",
+   "changes": "Tests: chart income check matches the line setting",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "912d487f189e610124eaf4e4cb8eaed1c240c904171619c10911fec240d46014",
-    "size": 19848388
+    "sha256": "bbb0ffed8d75d3ec4aaf8960788d67bb945640712c1efb263f4cee55880053cd",
+    "size": 19848307
    }
   }
  ]
