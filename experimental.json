@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.1.1.52",
+   "version": "1.1.1.53",
    "date": "2026-12-04",
-   "changes": "Historic values: up to 10 days and account filters; % change ignores near-zero starts; tax year steppers; spending date range; retirement starts in the retirement date's year; FHSA counts with the RRSP",
+   "changes": "Retirement: years already lived use your actual data",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "a4f8b06455acc02724ad6bdf78586f0b410c358013e677962c2d31b123402e6f",
-    "size": 19853099
+    "sha256": "8553334309730973eec3fa03c2abdd29623ba5da9dc27dc43887a4772c9a72d1",
+    "size": 19855798
    }
   }
  ]
