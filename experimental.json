@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.1.1.54",
+   "version": "1.1.1.55",
    "date": "2026-12-04",
-   "changes": "Retirement: Year by Year columns in collapsible groups",
+   "changes": "Retirement: years already lived use actual dividends, interest, margin interest and slip income",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "042d9e220f7a62da79d525f3cfe1b54a9a9ed26439441e4a72cb1196f994fbc7",
-    "size": 19855900
+    "sha256": "d7e3c132a9170631926465cb438fc14c12899a4c7b14b9b4ced3cc9441e67cd1",
+    "size": 19859353
    }
   }
  ]
