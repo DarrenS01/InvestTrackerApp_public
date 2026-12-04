@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.1.1.55",
+   "version": "1.1.1.56",
    "date": "2026-12-04",
-   "changes": "Retirement: years already lived use actual dividends, interest, margin interest and slip income",
+   "changes": "Retirement: tap an actual figure to see the records behind it",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "d7e3c132a9170631926465cb438fc14c12899a4c7b14b9b4ced3cc9441e67cd1",
-    "size": 19859353
+    "sha256": "89aa3d801fd88807017154b43c20aa8812715c7f79d6309416c5dac0331750ab",
+    "size": 19862312
    }
   }
  ]
