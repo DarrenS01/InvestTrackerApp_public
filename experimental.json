@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.1.1.53",
+   "version": "1.1.1.54",
    "date": "2026-12-04",
-   "changes": "Retirement: years already lived use your actual data",
+   "changes": "Retirement: Year by Year columns in collapsible groups",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "8553334309730973eec3fa03c2abdd29623ba5da9dc27dc43887a4772c9a72d1",
-    "size": 19855798
+    "sha256": "042d9e220f7a62da79d525f3cfe1b54a9a9ed26439441e4a72cb1196f994fbc7",
+    "size": 19855900
    }
   }
  ]
