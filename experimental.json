@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.1.1.64",
+   "version": "1.1.1.65",
    "date": "2026-12-05",
-   "changes": "Tests: rules that must hold for every combination of retirement settings",
+   "changes": "Budget: a year box beside each month box; typing in either fills the other",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "441253fc6657aad88d406e47e5fd13beda14c9f78dd1dbd4ee28ae109d07a83f",
-    "size": 19871864
+    "sha256": "21b4f0a6ed37ee42ab3654c3896e2f46d3c4e159de110b9e2ef4d841a7a68346",
+    "size": 19871741
    }
   }
  ]
