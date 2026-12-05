@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.1.1.63",
+   "version": "1.1.1.64",
    "date": "2026-12-05",
-   "changes": "Retirement: spending policies restart from today's portfolio when retirement is in the past",
+   "changes": "Tests: rules that must hold for every combination of retirement settings",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "ba4e14941bc9ded94d683dc7cb09bb973d0cc972771e32eab72a045b04301445",
-    "size": 19870091
+    "sha256": "441253fc6657aad88d406e47e5fd13beda14c9f78dd1dbd4ee28ae109d07a83f",
+    "size": 19871864
    }
   }
  ]
