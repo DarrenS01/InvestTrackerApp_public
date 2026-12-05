@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.1.1.57",
+   "version": "1.1.1.58",
    "date": "2026-12-05",
-   "changes": "Retirement: this year uses what happened so far plus the plan for the rest",
+   "changes": "Retirement: gradual margin payoff, strategy in the spending card, start from history; Budget calculator",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "35eb825d5edafc4a52b299f4ca62dae2bf18aa8e0da00f6b6c2b9b51808bf916",
-    "size": 19864133
+    "sha256": "99e328e33748ffd3252d8eb6f287988bd594b0f2a799c61a0a7f0721b03ba7bc",
+    "size": 19866952
    }
   }
  ]
