@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.1.1.62",
+   "version": "1.1.1.63",
    "date": "2026-12-05",
-   "changes": "Retirement: no false margin-call warning when paying the loan off",
+   "changes": "Retirement: spending policies restart from today's portfolio when retirement is in the past",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "df292b6411a9b850866bcc8693e3d6b300293369b5b4c8061422ac40de1418a5",
-    "size": 19869010
+    "sha256": "ba4e14941bc9ded94d683dc7cb09bb973d0cc972771e32eab72a045b04301445",
+    "size": 19870091
    }
   }
  ]
