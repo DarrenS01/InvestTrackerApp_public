@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.1.1.61",
+   "version": "1.1.1.62",
    "date": "2026-12-05",
-   "changes": "Retirement on the phone: tiles and dollar labels as in the approved mockup",
+   "changes": "Retirement: no false margin-call warning when paying the loan off",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "5f94e258bbd488c465b155bf590b7a075b003ab245f532b86951c7731aee1e26",
-    "size": 19869115
+    "sha256": "df292b6411a9b850866bcc8693e3d6b300293369b5b4c8061422ac40de1418a5",
+    "size": 19869010
    }
   }
  ]
