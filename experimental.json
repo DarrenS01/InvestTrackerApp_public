@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.1.1.60",
+   "version": "1.1.1.61",
    "date": "2026-12-05",
-   "changes": "Retirement on the phone: warnings in one bar, three key tiles, Year by year next, everything else under More detail",
+   "changes": "Retirement on the phone: tiles and dollar labels as in the approved mockup",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "3394f16783d50aed4c5f598df72743892789e5b83b78a378f3d9a661f044af9a",
-    "size": 19867801
+    "sha256": "5f94e258bbd488c465b155bf590b7a075b003ab245f532b86951c7731aee1e26",
+    "size": 19869115
    }
   }
  ]
