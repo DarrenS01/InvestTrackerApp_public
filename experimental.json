@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.1.1.56",
-   "date": "2026-12-04",
-   "changes": "Retirement: tap an actual figure to see the records behind it",
+   "version": "1.1.1.57",
+   "date": "2026-12-05",
+   "changes": "Retirement: this year uses what happened so far plus the plan for the rest",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "89aa3d801fd88807017154b43c20aa8812715c7f79d6309416c5dac0331750ab",
-    "size": 19862312
+    "sha256": "35eb825d5edafc4a52b299f4ca62dae2bf18aa8e0da00f6b6c2b9b51808bf916",
+    "size": 19864133
    }
   }
  ]
