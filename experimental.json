@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.1.1.67",
+   "version": "1.1.1.68",
    "date": "2026-12-06",
-   "changes": "Guardrails: Spending floor label, reason for each spending change on hover",
+   "changes": "Retirement: Edit plan and Simulation settings windows (calculate on Done), spending floor for every policy, policy comparison table (500+ simulated markets), scenarios and advanced charts removed; floating messages, shared window/stepper/money-box components",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "00b04c7b647711b06b041c9a706c0d6108a65e84987047ca47c1c9409011b689",
-    "size": 19874197
+    "sha256": "b9d0c108a95d51a511eb20f1958e5aae3b4cb5c9bb5d3459db3358ba8d665bf8",
+    "size": 19865993
    }
   }
  ]
