@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.1.1.68",
+   "version": "1.1.1.69",
    "date": "2026-12-06",
-   "changes": "Retirement: Edit plan and Simulation settings windows (calculate on Done), spending floor for every policy, policy comparison table (500+ simulated markets), scenarios and advanced charts removed; floating messages, shared window/stepper/money-box components",
+   "changes": "Trips: travel categories (future imports only), Add trip window with review and undo; help and tour updated; component and layout tests",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "b9d0c108a95d51a511eb20f1958e5aae3b4cb5c9bb5d3459db3358ba8d665bf8",
-    "size": 19865993
+    "sha256": "19cedbc67c6b4e27313ea9a975bf31cb3eb0ed9315776e20e38dcfd6d59040b3",
+    "size": 19872566
    }
   }
  ]
