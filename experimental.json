@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.1.1.65",
-   "date": "2026-12-05",
-   "changes": "Budget: a year box beside each month box; typing in either fills the other",
+   "version": "1.1.1.67",
+   "date": "2026-12-06",
+   "changes": "Guardrails: Spending floor label, reason for each spending change on hover",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "21b4f0a6ed37ee42ab3654c3896e2f46d3c4e159de110b9e2ef4d841a7a68346",
-    "size": 19871741
+    "sha256": "00b04c7b647711b06b041c9a706c0d6108a65e84987047ca47c1c9409011b689",
+    "size": 19874197
    }
   }
  ]
