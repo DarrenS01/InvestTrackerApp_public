@@ -1,13 +1,13 @@
 {
  "versions": [
   {
-   "version": "1.1.1.69",
+   "version": "1.1.1.70",
    "date": "2026-12-06",
-   "changes": "Trips: travel categories (future imports only), Add trip window with review and undo; help and tour updated; component and layout tests",
+   "changes": "Floor and ceiling uses the shared Spending floor; Year by year Total column (all accounts less the margin loan)",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "19cedbc67c6b4e27313ea9a975bf31cb3eb0ed9315776e20e38dcfd6d59040b3",
-    "size": 19872566
+    "sha256": "02d66948bb8f803e84f9b70632ca5de9adb029059e39e9796c49f05299e67b66",
+    "size": 19873411
    }
   }
  ]
