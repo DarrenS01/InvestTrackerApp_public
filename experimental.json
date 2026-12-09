@@ -1,13 +1,18 @@
 {
  "versions": [
   {
-   "version": "1.1.1.71",
+   "version": "1.1.1.72",
    "date": "2026-12-09",
-   "changes": "Settings > Bank sync: Plaid with the user's own keys (link a bank, check what comes back; nothing imported yet)",
+   "changes": "Linux: experimental builds publish a source zip, encryption at rest and protected backups on Linux, restart after an update under systemd",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "587e65ca141d78e3665d48323efe9e73e76f19195d4b3cffe978d3d5cced7601",
-    "size": 19882852
+    "sha256": "6bb02e7f88c31a677e7b0c4513c8458ca32ea4d23520b73788f035cf5750cb17",
+    "size": 19886079
+   },
+   "zip": {
+    "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/summit-experimental-1.1.1.72.zip",
+    "sha256": "cae31d1c637294281cc7d05960aff8936aaec227cd0164a80d495edb83fc89c3",
+    "size": 1024862
    }
   }
  ]
