@@ -1,18 +1,18 @@
 {
  "versions": [
   {
-   "version": "1.1.1.72",
+   "version": "1.1.1.73",
    "date": "2026-12-09",
-   "changes": "Linux: experimental builds publish a source zip, encryption at rest and protected backups on Linux, restart after an update under systemd",
+   "changes": "Bank sync on the phone too (PIN, and only with Changes from the phone on); fits a phone screen",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "6bb02e7f88c31a677e7b0c4513c8458ca32ea4d23520b73788f035cf5750cb17",
-    "size": 19886079
+    "sha256": "7729fb3c5a6393302714565fdc7f6708aca225be5930502cfbefc2311d198e73",
+    "size": 19885590
    },
    "zip": {
-    "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/summit-experimental-1.1.1.72.zip",
-    "sha256": "cae31d1c637294281cc7d05960aff8936aaec227cd0164a80d495edb83fc89c3",
-    "size": 1024862
+    "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/summit-experimental-1.1.1.73.zip",
+    "sha256": "bdd930ff7adb6a5216c47af8b625d52dc76e0ee2eccc20020c8e385b84db817c",
+    "size": 1025110
    }
   }
  ]
