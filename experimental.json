@@ -1,18 +1,18 @@
 {
  "versions": [
   {
-   "version": "1.1.1.74",
-   "date": "2026-12-09",
-   "changes": "Tests: CPI tests also block the backup download and exchange rates (they were going online); typed-date test follows the computer's date order",
+   "version": "1.1.1.75",
+   "date": "2026-12-10",
+   "changes": "Daily checks (bank sync included) run at 3 AM instead of midnight",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "ec3099c1358f621b9b0148b5c0df81a8800f1ab303dff9867ab6b0303dcbf135",
-    "size": 19893444
+    "sha256": "1f6ea55e51111522880959d2e176ac2dfefad8757c69e879d67cb3caf02b8dce",
+    "size": 19908305
    },
    "zip": {
-    "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/summit-experimental-1.1.1.74.zip",
-    "sha256": "37815d8dc0730ffe7e1c3ac1318f046e733ed84c83d705c9e3a1991dbc221d1b",
-    "size": 1032813
+    "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/summit-experimental-1.1.1.75.zip",
+    "sha256": "190068e84e29d8c1fc9962812789fd90a12fe47f164d2488e5a3b902debe9bf3",
+    "size": 1043449
    }
   }
  ]
