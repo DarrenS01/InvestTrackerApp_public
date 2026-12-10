@@ -1,18 +1,18 @@
 {
  "versions": [
   {
-   "version": "1.1.1.77",
+   "version": "1.2.0.78",
    "date": "2026-12-10",
-   "changes": "Tests: opening a page never starts the real background checks",
+   "changes": "Summit 1.2.0: bank sync, Budget calculator, Trips, Retirement with your real figures",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "6fdd29f290def13bfdc7cd6a08d835964315680f9fc0dad875c3c264216ddbc5",
-    "size": 19914056
+    "sha256": "a6763d7e8eaad3a958c562dfb514af475ac47d38449718c59dfbf20d681d6d45",
+    "size": 19912514
    },
    "zip": {
-    "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/summit-experimental-1.1.1.77.zip",
-    "sha256": "584564f7faaaf8ea5b46821e8bf1df6a0172a5485b36316918a88aaf89c08fe9",
-    "size": 1048520
+    "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/summit-experimental-1.2.0.78.zip",
+    "sha256": "0dfea8dec67dc4c93c050fa211896c08d5052aeb8510ef4da7b3367ca0ea9ad6",
+    "size": 1048624
    }
   }
  ]
