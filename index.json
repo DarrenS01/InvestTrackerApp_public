@@ -1,6 +1,21 @@
 {
   "versions": [
     {
+      "version": "1.2.0",
+      "date": "2026-12-10",
+      "changes": "Bank sync: link your bank through Plaid with your own free keys; trades, bank, card and line of credit transactions come in by themselves once a day, matched to the accounts you already have; Budget calculator; Trips: add a trip and file its spending under travel; Retirement: years already lived use your real figures, Edit plan window, spending floor for every policy, policy comparison table, gradual margin payoff, phone layout; Historic values: several days at once; Phone: going online or offline no longer asks for the PIN; setup asks only for your first name and date of birth; backup passphrase works with saved passwords; prices and rates are checked only when they change; encryption and updates on Linux.",
+      "exe": {
+        "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/v1.2.0/InvestTracker.exe",
+        "sha256": "1009ea0eb32b5c6bfa4b5cfc41fd7be4168d0bb97e7d171dde45046f4831b05a",
+        "size": 20499424
+      },
+      "zip": {
+        "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/v1.2.0/invest-tracker-1.2.0.zip",
+        "sha256": "3c087920a4a5b9d739ae402c954e99414ab2fc070fe01a4540b8626ef62bbf93",
+        "size": 1349056
+      }
+    },
+    {
       "version": "1.1.1",
       "date": "2026-11-30",
       "changes": "Spending: chart 6M to 5Y and daily 30D/90D, a % of income view with a savings goal, averages, a month picker, sort and filter by group, lines you choose in Settings, and after you retire spending against your plan; Retirement: retirement date (I'm retired in your profile), steadier 90% figures for every spending policy, Age column stays put; Mortgage: buying a home (land transfer tax, first-time buyer relief, default insurance, cost to own), saved inputs, updates as you type, yearly balances; Margin: real return on your own money; accounts can be left out of net worth; phone: deleting no longer opens a blank code page, and many layout fixes.",
