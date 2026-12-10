@@ -1,18 +1,18 @@
 {
  "versions": [
   {
-   "version": "1.1.1.75",
+   "version": "1.1.1.76",
    "date": "2026-12-10",
-   "changes": "Daily checks (bank sync included) run at 3 AM instead of midnight",
+   "changes": "Backup passphrase: one box with Show that works with saved passwords; the folder box is left alone and must be a whole path",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "1f6ea55e51111522880959d2e176ac2dfefad8757c69e879d67cb3caf02b8dce",
-    "size": 19908305
+    "sha256": "62fecdcbd36f430f0261d1177b3434ad650f751beed589aef9477474a5a43026",
+    "size": 19908324
    },
    "zip": {
-    "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/summit-experimental-1.1.1.75.zip",
-    "sha256": "190068e84e29d8c1fc9962812789fd90a12fe47f164d2488e5a3b902debe9bf3",
-    "size": 1043449
+    "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/summit-experimental-1.1.1.76.zip",
+    "sha256": "88a9032bb1ff127da14f1090d274d9d0007296af857cb8da47bca98df48e589a",
+    "size": 1044524
    }
   }
  ]
