@@ -1,18 +1,18 @@
 {
  "versions": [
   {
-   "version": "1.1.1.76",
+   "version": "1.1.1.77",
    "date": "2026-12-10",
-   "changes": "Backup passphrase: one box with Show that works with saved passwords; the folder box is left alone and must be a whole path",
+   "changes": "Tests: opening a page never starts the real background checks",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "62fecdcbd36f430f0261d1177b3434ad650f751beed589aef9477474a5a43026",
-    "size": 19908324
+    "sha256": "6fdd29f290def13bfdc7cd6a08d835964315680f9fc0dad875c3c264216ddbc5",
+    "size": 19914056
    },
    "zip": {
-    "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/summit-experimental-1.1.1.76.zip",
-    "sha256": "88a9032bb1ff127da14f1090d274d9d0007296af857cb8da47bca98df48e589a",
-    "size": 1044524
+    "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/summit-experimental-1.1.1.77.zip",
+    "sha256": "584564f7faaaf8ea5b46821e8bf1df6a0172a5485b36316918a88aaf89c08fe9",
+    "size": 1048520
    }
   }
  ]
