@@ -1,18 +1,18 @@
 {
  "versions": [
   {
-   "version": "1.2.0.80",
+   "version": "1.2.0.81",
    "date": "2026-12-14",
-   "changes": "Bank sync files a savings account Plaid reports as an investment account into your Savings (by number, transactions or balance) and folds in the copy an earlier sync made, after a backup; files and bank sync find each other's accounts by number both ways; Margin: Borrowed only switches at once (the ",
+   "changes": "Messages show above an open window (Settings and every dialog): Bank sync's Syncing and its errors were hidden behind Settings; Sync now while a sync runs says so",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "1e8f615496ecf7d921323c1cc1c0586931c57e6262405bf79675cbc45cf18f7b",
-    "size": 19918951
+    "sha256": "cf1a2e162354125e587dcef9136253a382faceb2840f90df6cd708b0867772f6",
+    "size": 19920616
    },
    "zip": {
-    "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/summit-experimental-1.2.0.80.zip",
-    "sha256": "cc11080c40966ac605fb57d872103b32b008980d4820ccad933676164c0846c5",
-    "size": 1053825
+    "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/summit-experimental-1.2.0.81.zip",
+    "sha256": "51090efc7b58167f302f8dfa7cc516d2be409340ef163080b836b412ac126504",
+    "size": 1055204
    }
   }
  ]
