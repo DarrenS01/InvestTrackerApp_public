@@ -1,18 +1,18 @@
 {
  "versions": [
   {
-   "version": "1.2.0.78",
-   "date": "2026-12-10",
-   "changes": "Summit 1.2.0: bank sync, Budget calculator, Trips, Retirement with your real figures",
+   "version": "1.2.0.80",
+   "date": "2026-12-14",
+   "changes": "Bank sync files a savings account Plaid reports as an investment account into your Savings (by number, transactions or balance) and folds in the copy an earlier sync made, after a backup; files and bank sync find each other's accounts by number both ways; Margin: Borrowed only switches at once (the ",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "a6763d7e8eaad3a958c562dfb514af475ac47d38449718c59dfbf20d681d6d45",
-    "size": 19912514
+    "sha256": "1e8f615496ecf7d921323c1cc1c0586931c57e6262405bf79675cbc45cf18f7b",
+    "size": 19918951
    },
    "zip": {
-    "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/summit-experimental-1.2.0.78.zip",
-    "sha256": "0dfea8dec67dc4c93c050fa211896c08d5052aeb8510ef4da7b3367ca0ea9ad6",
-    "size": 1048624
+    "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/summit-experimental-1.2.0.80.zip",
+    "sha256": "cc11080c40966ac605fb57d872103b32b008980d4820ccad933676164c0846c5",
+    "size": 1053825
    }
   }
  ]
