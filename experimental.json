@@ -1,18 +1,18 @@
 {
  "versions": [
   {
-   "version": "1.2.0.81",
+   "version": "1.2.0.82",
    "date": "2026-12-14",
-   "changes": "Messages show above an open window (Settings and every dialog): Bank sync's Syncing and its errors were hidden behind Settings; Sync now while a sync runs says so",
+   "changes": "Bank sync brings in options: buys, sells, short sales, expiry, exercise and assignment, recorded like a file import (contract, contracts, premium per share); the share trade beside an exercise or assignment isn't counted twice",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "cf1a2e162354125e587dcef9136253a382faceb2840f90df6cd708b0867772f6",
-    "size": 19920616
+    "sha256": "f20eff7e898eebefbe8e40c211e1d75bbb78cab78f0615e116538a634f6cabb3",
+    "size": 19923028
    },
    "zip": {
-    "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/summit-experimental-1.2.0.81.zip",
-    "sha256": "51090efc7b58167f302f8dfa7cc516d2be409340ef163080b836b412ac126504",
-    "size": 1055204
+    "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/summit-experimental-1.2.0.82.zip",
+    "sha256": "c919b93821040d399face9be3076f0b8c91128d9bb735e486affae71f00fd144",
+    "size": 1057810
    }
   }
  ]
