@@ -1,18 +1,18 @@
 {
  "versions": [
   {
-   "version": "1.2.0.85",
+   "version": "1.2.0.86",
    "date": "2026-12-15",
-   "changes": "Test: not dependent on an earlier test's computer name",
+   "changes": "Phone unlock: what the break-it test found",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "7afa1faf257f8503f24def0c8b04301a3397df6b0db56bea2c0ab54d850a5030",
-    "size": 19990557
+    "sha256": "64c1cd96d34f96dc210d13475aa6324e495000c8ed25f72ba5185708a1365a28",
+    "size": 19994097
    },
    "zip": {
-    "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/summit-experimental-1.2.0.85.zip",
-    "sha256": "ed83b52db4aeeec2e1068de8cd57243db264fa48f326da14b7f0a19a47c89d75",
-    "size": 1108519
+    "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/summit-experimental-1.2.0.86.zip",
+    "sha256": "ad730a4e580651fdb91492ff0fab8559d796f2087d9f38b96ffcb0f6f8c65f6c",
+    "size": 1113375
    }
   }
  ]
