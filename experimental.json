@@ -1,18 +1,18 @@
 {
  "versions": [
   {
-   "version": "1.2.0.87",
+   "version": "1.2.1.88",
    "date": "2026-12-15",
-   "changes": "Phone: choose the passcode on the phone, once, with the old PIN",
+   "changes": "Summit 1.2.1: phone passcode and fingerprint unlock, bank sync and file imports without doubles",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "241f7b564e9cf851b51f86301885064cdd2d5122a7780343923b786c2c6c0306",
-    "size": 19995406
+    "sha256": "f55023a459cd7f5481a903d7383e15997facff8343ee34666642f101d401ce62",
+    "size": 19995982
    },
    "zip": {
-    "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/summit-experimental-1.2.0.87.zip",
-    "sha256": "fb53264453a37e0b300c9791bdd4a4705b94608a4ae29615fee0aa1c941bdd57",
-    "size": 1115290
+    "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/summit-experimental-1.2.1.88.zip",
+    "sha256": "5166be618c1abb8b18f6abdcd91a92865b1b8664e93fa675b06a34dae81ef8e5",
+    "size": 1115618
    }
   }
  ]
