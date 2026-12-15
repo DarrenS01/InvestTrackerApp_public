@@ -1,18 +1,18 @@
 {
  "versions": [
   {
-   "version": "1.2.0.84",
+   "version": "1.2.0.85",
    "date": "2026-12-15",
-   "changes": "Break-it tests, round 2: equal trades on following days kept, another bank's file never filed by last 4, PIN tries one at a time",
+   "changes": "Test: not dependent on an earlier test's computer name",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "5d051c04abc64ca8cc7b7602292decb01b0c452ec5f5223e0a42627a259517fd",
-    "size": 19950438
+    "sha256": "7afa1faf257f8503f24def0c8b04301a3397df6b0db56bea2c0ab54d850a5030",
+    "size": 19990557
    },
    "zip": {
-    "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/summit-experimental-1.2.0.84.zip",
-    "sha256": "d764cbcaf4c4c104e97b86dabacc144f69b2c33258f58e83991626f2e0fa127f",
-    "size": 1078922
+    "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/summit-experimental-1.2.0.85.zip",
+    "sha256": "ed83b52db4aeeec2e1068de8cd57243db264fa48f326da14b7f0a19a47c89d75",
+    "size": 1108519
    }
   }
  ]
