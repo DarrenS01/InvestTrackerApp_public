@@ -1,18 +1,18 @@
 {
  "versions": [
   {
-   "version": "1.2.0.82",
-   "date": "2026-12-14",
-   "changes": "Bank sync brings in options: buys, sells, short sales, expiry, exercise and assignment, recorded like a file import (contract, contracts, premium per share); the share trade beside an exercise or assignment isn't counted twice",
+   "version": "1.2.0.83",
+   "date": "2026-12-15",
+   "changes": "Files and bank sync can cover the same days: nothing doubled in either order, a bank linked again or a reissued entry is recognised, equal purchases are kept; \"Check against bank\" compares shares, cash and entries and only reads",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "f20eff7e898eebefbe8e40c211e1d75bbb78cab78f0615e116538a634f6cabb3",
-    "size": 19923028
+    "sha256": "27cb11ba823c8fe5265a1d5a374b39d74869a47268f698f5a6ca4a2576dbe7da",
+    "size": 19937155
    },
    "zip": {
-    "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/summit-experimental-1.2.0.82.zip",
-    "sha256": "c919b93821040d399face9be3076f0b8c91128d9bb735e486affae71f00fd144",
-    "size": 1057810
+    "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/summit-experimental-1.2.0.83.zip",
+    "sha256": "d1054cb16f0cf38bdb25ae310681b9bbeb988fc3c3cd868dca8d01db3f79d247",
+    "size": 1068183
    }
   }
  ]
