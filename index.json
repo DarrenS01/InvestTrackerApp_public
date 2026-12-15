@@ -1,6 +1,21 @@
 {
   "versions": [
     {
+      "version": "1.2.1",
+      "date": "2026-12-15",
+      "changes": "Phone: its own passcode (a phone that used the PIN chooses one the first time) and fingerprint or face unlock; Bank sync: options, Reconnect when a bank asks you to sign in again, savings kept as investment accounts go to Savings, margin interest recorded as interest, Check against bank; Files and bank sync can cover the same days without missing or doubled entries; cost base: superficial losses with registered accounts and splits reported twice; damaged numbers, dates and files are refused; Margin: Borrowed only switches at once; Security: every browser unlocks for itself, wrong tries are kept and slowed, backups need the PIN; Privacy: the eye button covers every box and chart, uploads stay in memory, online prices can be turned off, Forgot PIN deletes the whole profile.",
+      "exe": {
+        "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/v1.2.1/InvestTracker.exe",
+        "sha256": "62fdab0968ef0979411d893464d8e16b77220bb9df024a0811da78ffc0b8fd3a",
+        "size": 20580841
+      },
+      "zip": {
+        "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/v1.2.1/invest-tracker-1.2.1.zip",
+        "sha256": "79ac951c845507b0e4f2bd25963509188b974554f034908af2a379110568a94e",
+        "size": 1386359
+      }
+    },
+    {
       "version": "1.2.0",
       "date": "2026-12-10",
       "changes": "Bank sync: link your bank through Plaid with your own free keys; trades, bank, card and line of credit transactions come in by themselves once a day, matched to the accounts you already have; Budget calculator; Trips: add a trip and file its spending under travel; Retirement: years already lived use your real figures, Edit plan window, spending floor for every policy, policy comparison table, gradual margin payoff, phone layout; Historic values: several days at once; Phone: going online or offline no longer asks for the PIN; setup asks only for your first name and date of birth; backup passphrase works with saved passwords; prices and rates are checked only when they change; encryption and updates on Linux.",
