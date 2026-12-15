@@ -1,18 +1,18 @@
 {
  "versions": [
   {
-   "version": "1.2.0.83",
+   "version": "1.2.0.84",
    "date": "2026-12-15",
-   "changes": "Files and bank sync can cover the same days: nothing doubled in either order, a bank linked again or a reissued entry is recognised, equal purchases are kept; \"Check against bank\" compares shares, cash and entries and only reads",
+   "changes": "Break-it tests, round 2: equal trades on following days kept, another bank's file never filed by last 4, PIN tries one at a time",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "27cb11ba823c8fe5265a1d5a374b39d74869a47268f698f5a6ca4a2576dbe7da",
-    "size": 19937155
+    "sha256": "5d051c04abc64ca8cc7b7602292decb01b0c452ec5f5223e0a42627a259517fd",
+    "size": 19950438
    },
    "zip": {
-    "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/summit-experimental-1.2.0.83.zip",
-    "sha256": "d1054cb16f0cf38bdb25ae310681b9bbeb988fc3c3cd868dca8d01db3f79d247",
-    "size": 1068183
+    "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/summit-experimental-1.2.0.84.zip",
+    "sha256": "d764cbcaf4c4c104e97b86dabacc144f69b2c33258f58e83991626f2e0fa127f",
+    "size": 1078922
    }
   }
  ]
