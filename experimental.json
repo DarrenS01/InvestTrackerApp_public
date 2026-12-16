@@ -1,18 +1,18 @@
 {
  "versions": [
   {
-   "version": "1.2.1.88",
-   "date": "2026-12-15",
-   "changes": "Summit 1.2.1: phone passcode and fingerprint unlock, bank sync and file imports without doubles",
+   "version": "1.2.1.89",
+   "date": "2026-12-16",
+   "changes": "Check against bank: pending charges explain a difference, savings reported as an investment are compared",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "f55023a459cd7f5481a903d7383e15997facff8343ee34666642f101d401ce62",
-    "size": 19995982
+    "sha256": "14fbce38cb8c846fd6549a76dc001e2b08acc070ceee9ad480763bbfd6298f52",
+    "size": 19998103
    },
    "zip": {
-    "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/summit-experimental-1.2.1.88.zip",
-    "sha256": "5166be618c1abb8b18f6abdcd91a92865b1b8664e93fa675b06a34dae81ef8e5",
-    "size": 1115618
+    "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/summit-experimental-1.2.1.89.zip",
+    "sha256": "0d20ed9205a0428f84dcaa9e2ee9bd2d67797f50d39d2b9128fe2c726375a321",
+    "size": 1120425
    }
   }
  ]
