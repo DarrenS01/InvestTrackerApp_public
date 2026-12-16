@@ -1,18 +1,18 @@
 {
  "versions": [
   {
-   "version": "1.2.1.89",
+   "version": "1.2.1.90",
    "date": "2026-12-16",
-   "changes": "Check against bank: pending charges explain a difference, savings reported as an investment are compared",
+   "changes": "Check against bank: a charge pending on the day of linking is recognized for banks linked earlier",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "14fbce38cb8c846fd6549a76dc001e2b08acc070ceee9ad480763bbfd6298f52",
-    "size": 19998103
+    "sha256": "0d46834e24b2aef3a0b4911737c25fe8cb6f64cc85a3a0ab09a98fcdff38cfee",
+    "size": 19999973
    },
    "zip": {
-    "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/summit-experimental-1.2.1.89.zip",
-    "sha256": "0d20ed9205a0428f84dcaa9e2ee9bd2d67797f50d39d2b9128fe2c726375a321",
-    "size": 1120425
+    "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/summit-experimental-1.2.1.90.zip",
+    "sha256": "4bea5837f5d4d70a3337c270d9ac701851b23eed75d15d6198fac653c2a982b5",
+    "size": 1121348
    }
   }
  ]
