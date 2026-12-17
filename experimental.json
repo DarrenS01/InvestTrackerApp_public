@@ -1,18 +1,18 @@
 {
  "versions": [
   {
-   "version": "1.2.1.93",
+   "version": "1.2.1.94",
    "date": "2026-12-17",
-   "changes": "Browser tests wait for a page that is still loading after a save",
+   "changes": "Phone: the background checks are refused quietly, no more \"Do this on your computer\" bar",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "1b8f31427d8ed85a24363bcb61f901b2db0feaf8396140be714d1b6a943568c4",
-    "size": 20008222
+    "sha256": "aa15c2bea3cfb8bed264d8a1b580797ce689a4757313316fe35757cf06dc5a10",
+    "size": 20008852
    },
    "zip": {
-    "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/summit-experimental-1.2.1.93.zip",
-    "sha256": "4f42039e604db138820493c29df1df58832aa910ca69e491fe369d6e76826d38",
-    "size": 1150101
+    "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/summit-experimental-1.2.1.94.zip",
+    "sha256": "4479aff112d406d94bceef9ad707a404ad63de9c5cd4d9c5bbbd35f761c3ec41",
+    "size": 1150349
    }
   }
  ]
