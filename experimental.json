@@ -1,18 +1,18 @@
 {
  "versions": [
   {
-   "version": "1.2.1.94",
+   "version": "1.2.1.96",
    "date": "2026-12-17",
-   "changes": "Phone: the background checks are refused quietly, no more \"Do this on your computer\" bar",
+   "changes": "A rate fill after bank sync never stops the sync",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "aa15c2bea3cfb8bed264d8a1b580797ce689a4757313316fe35757cf06dc5a10",
-    "size": 20008852
+    "sha256": "3bb506c2a41130837bb80c6948f1e0c70194f8386f4670405ae30cac72707e3a",
+    "size": 20009295
    },
    "zip": {
-    "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/summit-experimental-1.2.1.94.zip",
-    "sha256": "4479aff112d406d94bceef9ad707a404ad63de9c5cd4d9c5bbbd35f761c3ec41",
-    "size": 1150349
+    "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/summit-experimental-1.2.1.96.zip",
+    "sha256": "fa6491ef6180a643f31b74eb0ae38bf039f8e33c348089762b9c6122c29245ac",
+    "size": 1151007
    }
   }
  ]
