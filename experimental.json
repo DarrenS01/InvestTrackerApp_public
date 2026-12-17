@@ -1,18 +1,18 @@
 {
  "versions": [
   {
-   "version": "1.2.1.91",
-   "date": "2026-12-16",
-   "changes": "Options from bank sync are counted in contracts; Modules on the phone with its own choices; open options on Overview can be hidden",
+   "version": "1.2.1.93",
+   "date": "2026-12-17",
+   "changes": "Browser tests wait for a page that is still loading after a save",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "7de8b78e09be0ff92634589bb714935d08f390ff471184a11a8924e0df534e36",
-    "size": 20004722
+    "sha256": "1b8f31427d8ed85a24363bcb61f901b2db0feaf8396140be714d1b6a943568c4",
+    "size": 20008222
    },
    "zip": {
-    "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/summit-experimental-1.2.1.91.zip",
-    "sha256": "cc8601d023c585d2e535bf9d2b59320fef862b1e434b6aa345469835dc135007",
-    "size": 1125849
+    "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/summit-experimental-1.2.1.93.zip",
+    "sha256": "4f42039e604db138820493c29df1df58832aa910ca69e491fe369d6e76826d38",
+    "size": 1150101
    }
   }
  ]
