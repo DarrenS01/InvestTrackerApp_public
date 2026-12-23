@@ -1,18 +1,18 @@
 {
  "versions": [
   {
-   "version": "1.2.1.96",
-   "date": "2026-12-17",
-   "changes": "A rate fill after bank sync never stops the sync",
+   "version": "1.2.1.98",
+   "date": "2026-12-23",
+   "changes": "Experimental's red icons are ready-made files: Pillow is no longer needed",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "3bb506c2a41130837bb80c6948f1e0c70194f8386f4670405ae30cac72707e3a",
-    "size": 20009295
+    "sha256": "812a314a7e12e212625851d5e224091129479e0791e9bf00ad936de57a4bd64d",
+    "size": 20502039
    },
    "zip": {
-    "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/summit-experimental-1.2.1.96.zip",
-    "sha256": "fa6491ef6180a643f31b74eb0ae38bf039f8e33c348089762b9c6122c29245ac",
-    "size": 1151007
+    "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/summit-experimental-1.2.1.98.zip",
+    "sha256": "3d01706aa80801c29e5086e0d41b8ad58211f147ae1f352697becf093007423f",
+    "size": 1643311
    }
   }
  ]
