@@ -1,18 +1,18 @@
 {
  "versions": [
   {
-   "version": "1.2.1.98",
-   "date": "2026-12-23",
-   "changes": "Experimental's red icons are ready-made files: Pillow is no longer needed",
+   "version": "1.2.1.99",
+   "date": "2026-12-25",
+   "changes": "Floating headings stay over their columns in the retirement table; Keep the loan says spending sales repay a share",
    "exe": {
     "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/SummitExperimental.exe",
-    "sha256": "812a314a7e12e212625851d5e224091129479e0791e9bf00ad936de57a4bd64d",
-    "size": 20502039
+    "sha256": "81d6e21e500ebbba31a29a60864bf07a6ed1b63c8f66a02cc28168cbb7e1aa12",
+    "size": 20502338
    },
    "zip": {
-    "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/summit-experimental-1.2.1.98.zip",
-    "sha256": "3d01706aa80801c29e5086e0d41b8ad58211f147ae1f352697becf093007423f",
-    "size": 1643311
+    "url": "https://github.com/DarrenS01/InvestTrackerApp_public/releases/download/experimental/summit-experimental-1.2.1.99.zip",
+    "sha256": "1ced0143f9857021163e4ebb9c6e618c910e7d1394146853d13ae496c329661a",
+    "size": 1643817
    }
   }
  ]
